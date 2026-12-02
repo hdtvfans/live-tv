@@ -1,10 +1,10 @@
-最后更新时间: 2026-12-01 08:21:51 UTC
+最后更新时间: 2026-12-02 14:55:28 UTC
 直播源抓取: 成功 12 / 共 14 个
-合并后频道数: 1143
-总线路数(含备用): 2303
-EPG 抓取: 成功（来源: https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml.gz，压缩体积 790759 字节）
+合并后频道数: 1150
+总线路数(含备用): 2304
+EPG 抓取: 成功（来源: https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/e.xml.gz，压缩体积 686771 字节）
 
 【文件指纹】（两次对比即可知内容是否变化）
-live.m3u: 360001 字节, 指纹 72bb680586
-live_gbk.txt: 201380 字节, 指纹 e2e03c0d1e
-live_gbk.m3u: 326375 字节, 指纹 aa1a888d82
+live.m3u: 360392 字节, 指纹 b8a3efe31e
+live_gbk.txt: 201657 字节, 指纹 f859eb956a
+live_gbk.m3u: 326764 字节, 指纹 8ac0758fd9
